@@ -18,6 +18,7 @@
             <option value="$PROJECT_DIR$/core/utility" />
             <option value="$PROJECT_DIR$/feature" />
             <option value="$PROJECT_DIR$/feature/categories" />
+            <option value="$PROJECT_DIR$/feature/sources" />
           </set>
         </option>
       </GradleProjectSettings>

@@ -14,6 +14,7 @@ import androidx.navigation.compose.composable
 import androidx.navigation.compose.rememberNavController
 import androidx.navigation.navArgument
 import com.hamric.feature.categories.presentation.ui.CategoriesScreen
+import com.hamric.feature.sources.presentation.ui.SourcesScreen
 import com.hamric.nius.ui.theme.NiusTheme
 import dagger.hilt.android.AndroidEntryPoint
 
@@ -58,7 +59,13 @@ fun MyNewsNavigation() {
         ) { backStackEntry ->
             val category= backStackEntry.arguments?.getString("category") ?: ""
 
-            print("must open Sources Screen")
+            SourcesScreen(
+                category = category,
+                onSourceClick = { source ->
+                    navController.navigate("articles/${source.id}/${source.name}")
+                },
+                onBack = { navController.popBackStack() }
+            )
         }
     }
 }
