@@ -4,12 +4,25 @@ Developed using Android Studio Quail 1 2026.1.1 Patch 2:
 - Multi Module
 - Jetpack Compose
 - Dagger-Hilt 
-- Test
+- UI & Unit Test
+- Coil3
 - Retrofit + Okhttp
-- CI
 - Room Database
 - Coroutines + Flow
 - ProGuard rules
+
+## 🚀 Feature
+| Categories | Sources |
+|-----------|--------------|
+| ![Categories Screen](screenshots/categories_screen.png) | ![Sources Screen](screenshots/sources_screen.png) |
+
+| Articles | Article Viewer |
+|-----------|--------------|
+| ![Articles Screen](screenshots/articles_screen.png) | ![Articles Viewer](screenshots/article_viewer.png) |
+
+- Caching Preview Image URL for each categories (it very complicated because limited API avability)
+- Caching Sources each categories
+- Search & Sort feature on Sources Screen and Articles Screen
 
 ## 🚀 Getting Started
 1. Clone the Repository

@@ -26,10 +26,12 @@ android {
 
     buildTypes {
         release {
-            optimization {
-                enable = true
-                packageScope = setOf("androidx.**", "kotlin.**", "kotlinx.**")
-            }
+            isMinifyEnabled = true
+            isShrinkResources = true
+            proguardFiles(
+                getDefaultProguardFile("proguard-android-optimize.txt"),
+                "proguard-rules.pro"
+            )
         }
     }
     compileOptions {
@@ -50,6 +52,8 @@ kotlin {
 dependencies {
     implementation(project(":core:model"))
     implementation(project(":feature:categories"))
+    implementation(project(":feature:sources"))
+    implementation(project(":feature:articles"))
 
     //jetpack compose
     implementation(platform(libs.androidx.compose.bom))
