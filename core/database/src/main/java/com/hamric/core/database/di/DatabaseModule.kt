@@ -4,6 +4,7 @@ import android.content.Context
 import androidx.room.Room
 import com.hamric.core.database.NewsDatabase
 import com.hamric.core.database.dao.CategoryDao
+import com.hamric.core.database.dao.SourceDao
 import dagger.Module
 import dagger.Provides
 import dagger.hilt.InstallIn
@@ -32,5 +33,10 @@ object DatabaseModule {
     @Provides
     fun provideCategoryDao(database: NewsDatabase): CategoryDao {
         return database.categoryDao()
+    }
+
+    @Provides
+    fun provideSourceDao(database: NewsDatabase): SourceDao {
+        return database.sourceDao()
     }
 }

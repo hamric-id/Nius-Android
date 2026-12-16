@@ -50,6 +50,7 @@ kotlin {
 dependencies {
     implementation(project(":core:model"))
     implementation(project(":feature:categories"))
+    implementation(project(":feature:sources"))
 
     //jetpack compose
     implementation(platform(libs.androidx.compose.bom))
